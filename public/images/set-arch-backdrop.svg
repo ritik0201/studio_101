@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" fill="none">
+  <rect width="900" height="675" fill="#EFE8DC"/>
+  <!-- Minimalist Arched Recess -->
+  <rect x="110" y="60" width="680" height="520" fill="#FAF7F2" stroke="#111111" stroke-width="2"/>
+  <path d="M275 580 V255 C275 158 353 85 450 85 C547 85 625 158 625 255 V580 Z" fill="#EFE8DC" stroke="#111111" stroke-width="2"/>
+  <!-- Sculptural Half-Circle & Block Props -->
+  <path d="M325 580 A125 125 0 0 1 575 580 Z" fill="#C4492A"/>
+  <rect x="495" y="420" width="90" height="160" fill="#111111"/>
+  <circle cx="385" cy="400" r="46" fill="#FAF7F2" stroke="#111111" stroke-width="2"/>
+  <line x1="60" y1="580" x2="840" y2="580" stroke="#111111" stroke-width="2"/>
+</svg>

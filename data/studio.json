@@ -1,0 +1,237 @@
+{
+  "brand": {
+    "name": "Studio 1O1",
+    "handle": "@visit.studio1o1",
+    "instagramUrl": "https://www.instagram.com/visit.studio1o1",
+    "tagline": "Built for creators, brands & real stories.",
+    "subTagline": "Stating to be one of a kind",
+    "logo": "/images/studio-101-logo.png",
+    "city": "Mumbai",
+    "address": "Sample Studio Address, Andheri West, Mumbai 400053 (Sample)",
+    "landmark": "Near Link Road Creative Hub (Sample)",
+    "timings": "08:00 – 22:00 Daily (Sample)",
+    "openHour": 8,
+    "closeHour": 22,
+    "minHours": 1,
+    "maxConsecutiveHours": 10,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "areaSqFt": "1,200 sq ft (Sample)",
+    "ceilingHeight": "12 ft Clear Height (Sample)",
+    "capacity": "Up to 12 crew & talent (Sample)",
+    "contactPhone": "+91 98000 00101 (Sample)",
+    "contactEmail": "hello@studio1o1-sample.example (Sample)"
+  },
+  "palette": {
+    "background": "#FAF7F2",
+    "surface": "#EFE8DC",
+    "text": "#111111",
+    "accent": "#C4492A",
+    "available": "#2D6A4F",
+    "booked": "#8C857B"
+  },
+  "hero": {
+    "image": "/images/hero-cyc-stage.svg",
+    "alt": "Studio 1O1 cyclorama white backdrop stage with overhead lighting grid and minimalist seating (Placeholder)",
+    "badge": "Mumbai · Creator & Production Space",
+    "ctaLabel": "Check availability"
+  },
+  "spaces": [
+    {
+      "id": "cyc-stage",
+      "title": "Cyclorama & Gel Stage",
+      "description": "Seamless curved white shoot wall with overhead lighting grid and modular C-stand rig for clean commercial or moody gel looks.",
+      "image": "/images/hero-cyc-stage.svg",
+      "alt": "Minimal white cyclorama wall with lighting stand and chair (Placeholder)",
+      "tag": "Main Floor"
+    },
+    {
+      "id": "lounge-set",
+      "title": "Living Room Lifestyle Set",
+      "description": "Warm sandstone-toned sofa lounge with coffee table, greenery, and soft ambient light tailored for UGC, reels, and lifestyle frames.",
+      "image": "/images/set-lounge.svg",
+      "alt": "Warm cream sofa and coffee table lifestyle studio corner (Placeholder)",
+      "tag": "Lifestyle Set"
+    },
+    {
+      "id": "arch-backdrops",
+      "title": "Arched Alcove & Backdrops",
+      "description": "Minimalist architectural arch recess paired with changeable seamless paper backdrops and sculptural geometric props.",
+      "image": "/images/set-arch-backdrop.svg",
+      "alt": "Minimalist studio arch niche and backdrop wall with props (Placeholder)",
+      "tag": "Editorial"
+    },
+    {
+      "id": "vanity-mua",
+      "title": "Vanity & MUA Room",
+      "description": "Private makeup and styling room with warm globe mirror lighting, full prep counter, and changing access.",
+      "image": "/images/set-vanity-mua.svg",
+      "alt": "Dedicated studio vanity mirror and makeup counter (Placeholder)",
+      "tag": "Prep Suite"
+    },
+    {
+      "id": "lighting-rig",
+      "title": "Dramatic Parabolic & RGB Bay",
+      "description": "Switch seamlessly from crisp daylight softboxes to sculpted crimson, amber, and violet lighting moods in one setup.",
+      "image": "/images/set-lighting-rig.svg",
+      "alt": "Parabolic light modifier casting warm studio glow on set (Placeholder)",
+      "tag": "Lighting"
+    },
+    {
+      "id": "podcast-corner",
+      "title": "Podcast & Creator Corner",
+      "description": "Multi-angle creator nook suited for two-person podcasts, talking-head series, and tabletop product cinematography.",
+      "image": "/images/set-podcast-creator.svg",
+      "alt": "Two-mic creator and podcast recording corner (Placeholder)",
+      "tag": "Audio & Video"
+    }
+  ],
+  "rates": [
+    {
+      "id": "standard-hourly",
+      "name": "Standard Studio Hour (Sample)",
+      "pricePerHour": 2500,
+      "minHours": 1,
+      "badge": "Hourly",
+      "summary": "Full floor access across all standing sets, seamless white wall, and basic continuous lighting. (Sample)"
+    },
+    {
+      "id": "half-day",
+      "name": "Half-Day Creator Block (Sample)",
+      "pricePerHour": 2250,
+      "minHours": 4,
+      "badge": "4+ hrs",
+      "summary": "Discounted hourly rate when booking 4 or more consecutive hours — includes Vanity & MUA Room access. (Sample)"
+    },
+    {
+      "id": "full-day",
+      "name": "Full-Day Production Block (Sample)",
+      "pricePerHour": 2000,
+      "minHours": 8,
+      "badge": "8+ hrs",
+      "summary": "Best value for brand campaigns, glam lookbooks, and full-day creator batching (8+ consecutive hours). (Sample)"
+    }
+  ],
+  "addons": [
+    {
+      "id": "rgb-parabolic",
+      "name": "RGB Gel & Parabolic Modifier Pack (Sample)",
+      "price": 1200,
+      "pricingType": "flat",
+      "description": "Additional high-output RGB tubes, colored gels, and deep parabolic modifier for dramatic mood shifts. (Sample)"
+    },
+    {
+      "id": "seamless-pull",
+      "name": "Fresh Seamless Paper Pull (Sample)",
+      "price": 800,
+      "pricingType": "flat",
+      "description": "Fresh full-length roll sweep across chosen backdrop colour (Chalk, Cobalt, or Sandstone). (Sample)"
+    },
+    {
+      "id": "podcast-audio",
+      "name": "Dual Podcast Mic & Interface Kit (Sample)",
+      "price": 1500,
+      "pricingType": "flat",
+      "description": "Two broadcast dynamic mics, boom arms, and 2-channel audio recorder ready for plug-and-shoot. (Sample)"
+    },
+    {
+      "id": "extra-assistant",
+      "name": "On-Set Lighting Assistant (Sample)",
+      "price": 600,
+      "pricingType": "per_hour",
+      "description": "Dedicated studio hand for C-stand adjustments, modifier swaps, and grip support. (Sample)"
+    }
+  ],
+  "shootTypes": [
+    "Reels & Creator Content",
+    "Glam / Fashion Lookbook",
+    "Bridal & Maternity Portrait",
+    "Podcast / Video Interview",
+    "Product Cinematography",
+    "Brand Campaign / Commercial"
+  ],
+  "equipment": [
+    {
+      "category": "Lighting & Modifiers",
+      "items": [
+        "Overhead studio grid lights with soft diffusion",
+        "2× Bi-color LED COB lights + octabox & deep parabolic modifiers (Sample)",
+        "RGB LED tubes & color gels for crimson, violet, and tungsten scenes",
+        "4× Heavy-duty C-stands with boom arms & sandbags (Sample)"
+      ]
+    },
+    {
+      "category": "Backdrops & Sets",
+      "items": [
+        "Curved white cyclorama wall & architectural arched niche",
+        "Motorised/wall-mounted backdrop rolls (White, Charcoal, Cobalt) (Sample)",
+        "Warm beige sofa lounge & tabletop surface for product shoots",
+        "Sculptural geometric props & minimal boucle accent seating"
+      ]
+    },
+    {
+      "category": "Support & Prep",
+      "items": [
+        "Dedicated Vanity & MUA Room with warm globe mirror lights",
+        "Garment steamer, clothing rack & full-length styling mirror (Sample)",
+        "High-speed Wi-Fi & 3-phase power points for multi-light rigs (Sample)",
+        "Air-conditioned shooting bay with acoustic soft furnishings (Sample)"
+      ]
+    }
+  ],
+  "amenities": [
+    "Private Vanity & MUA Room",
+    "Living Room Lounge Set",
+    "Changing Area & Garment Rack (Sample)",
+    "Air Conditioning (Sample)",
+    "High-Speed Wi-Fi (Sample)",
+    "Filtered Water & Tea/Coffee Station (Sample)"
+  ],
+  "houseRules": [
+    "Footwear must be clean or taped with gaffer tape before stepping onto the white cyclorama floor. (Sample)",
+    "Slot timing includes load-in, setup, shoot, and pack-up; please wrap 10 minutes before your slot ends. (Sample)",
+    "No open flames, smoke bombs, confetti, or paint without prior studio approval. (Sample)",
+    "Please handle C-stands, modifiers, and props carefully; crew is responsible for accidental gear damage. (Sample)",
+    "Outside food and beverages are welcome in the lounge area; keep liquids off backdrop sweeps. (Sample)"
+  ],
+  "faqs": [
+    {
+      "q": "What is included in a standard hourly booking?",
+      "a": "Every booking gives you private access to Studio 1O1's main shooting bay, living-room lounge, arched alcove, basic continuous lights, C-stands, and the Vanity/MUA room. (Sample details)"
+    },
+    {
+      "q": "Do I need to select consecutive hours?",
+      "a": "Yes. Bookings run in continuous hourly blocks (minimum 1 hour) so your crew gets uninterrupted setup and shoot time."
+    },
+    {
+      "q": "Can we bring our own camera and lighting crew?",
+      "a": "Yes, creators, photographers, stylists, and full production teams are welcome. You can bring your own cameras, lenses, and extra grip gear. (Sample)"
+    },
+    {
+      "q": "Is there a dedicated makeup and changing space?",
+      "a": "Yes — Studio 1O1 features a dedicated Vanity & MUA Room with illuminated mirrors, as highlighted on @visit.studio1o1."
+    },
+    {
+      "q": "How does online booking work on this website?",
+      "a": "Selecting available time slots and submitting the booking form saves your reservation locally in your browser (localStorage) without any upfront payment or account."
+    }
+  ],
+  "keyHighlights": [
+    {
+      "label": "Location",
+      "value": "Andheri West, Mumbai (Sample)"
+    },
+    {
+      "label": "Floor Area",
+      "value": "1,200 sq ft · 12 ft ceiling (Sample)"
+    },
+    {
+      "label": "Sample Rate",
+      "value": "From ₹2,000–₹2,500 / hr (Sample)"
+    },
+    {
+      "label": "Hours",
+      "value": "08:00 – 22:00 Daily (Sample)"
+    }
+  ]
+}

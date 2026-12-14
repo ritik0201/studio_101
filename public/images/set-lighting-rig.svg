@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" fill="none">
+  <rect width="900" height="675" fill="#111111"/>
+  <!-- Crimson/Terracotta Parabolic Gel Sweep -->
+  <ellipse cx="470" cy="355" rx="310" ry="260" fill="#C4492A" opacity="0.48"/>
+  <ellipse cx="470" cy="355" rx="180" ry="150" fill="#C4492A" opacity="0.52"/>
+  <circle cx="470" cy="355" r="90" fill="#FAF7F2" opacity="0.22"/>
+  <!-- Deep Parabolic Modifier & Stand -->
+  <line x1="215" y1="120" x2="215" y2="590" stroke="#FAF7F2" stroke-width="4"/>
+  <path d="M165 590 L215 555 L265 590" stroke="#FAF7F2" stroke-width="4" stroke-linecap="round"/>
+  <path d="M215 170 L325 140 L375 235 L295 270 Z" fill="#EFE8DC"/>
+  <ellipse cx="350" cy="188" rx="22" ry="52" transform="rotate(-24 350 188)" fill="#FAF7F2"/>
+  <!-- Silhouette Accent Chair -->
+  <rect x="425" y="425" width="90" height="70" rx="26" fill="#8C857B"/>
+  <line x1="440" y1="495" x2="432" y2="565" stroke="#FAF7F2" stroke-width="3"/>
+  <line x1="500" y1="495" x2="508" y2="565" stroke="#FAF7F2" stroke-width="3"/>
+</svg>

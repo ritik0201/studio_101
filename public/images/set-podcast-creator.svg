@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" fill="none">
+  <rect width="900" height="675" fill="#FAF7F2"/>
+  <rect x="85" y="75" width="730" height="445" rx="14" fill="#EFE8DC"/>
+  <!-- Acoustic Panel Lines -->
+  <line x1="210" y1="125" x2="210" y2="410" stroke="#8C857B" stroke-width="2" opacity="0.45"/>
+  <line x1="238" y1="125" x2="238" y2="410" stroke="#8C857B" stroke-width="2" opacity="0.45"/>
+  <line x1="662" y1="125" x2="662" y2="410" stroke="#8C857B" stroke-width="2" opacity="0.45"/>
+  <line x1="690" y1="125" x2="690" y2="410" stroke="#8C857B" stroke-width="2" opacity="0.45"/>
+  <!-- Podcast Table & Dual Broadcast Mics -->
+  <rect x="230" y="455" width="440" height="22" rx="4" fill="#111111"/>
+  <line x1="280" y1="477" x2="280" y2="575" stroke="#111111" stroke-width="6"/>
+  <line x1="620" y1="477" x2="620" y2="575" stroke="#111111" stroke-width="6"/>
+  <!-- Left Mic Arm -->
+  <path d="M290 455 L290 385 L360 355" stroke="#111111" stroke-width="4" stroke-linecap="round"/>
+  <rect x="355" y="340" width="38" height="20" rx="10" transform="rotate(-18 355 340)" fill="#C4492A"/>
+  <!-- Right Mic Arm -->
+  <path d="M610 455 L610 385 L540 355" stroke="#111111" stroke-width="4" stroke-linecap="round"/>
+  <rect x="508" y="328" width="38" height="20" rx="10" transform="rotate(18 508 328)" fill="#C4492A"/>
+  <!-- Recording Live Indicator Dot -->
+  <circle cx="450" cy="235" r="24" fill="#2D6A4F" opacity="0.18"/>
+  <circle cx="450" cy="235" r="9" fill="#2D6A4F"/>
+</svg>

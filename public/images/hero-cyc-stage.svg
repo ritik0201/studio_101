@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bgWall" x1="0" y1="0" x2="0" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8DFCF"/>
+      <stop offset="100%" stop-color="#DFD4C0"/>
+    </linearGradient>
+    <linearGradient id="cycSurface" x1="600" y1="70" x2="600" y2="665" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCF9F4"/>
+      <stop offset="68%" stop-color="#FAF7F2"/>
+      <stop offset="84%" stop-color="#F2EAE0"/>
+      <stop offset="100%" stop-color="#EAE0D0"/>
+    </linearGradient>
+    <radialGradient id="gelGlow" cx="0.67" cy="0.46" r="0.34">
+      <stop offset="0%" stop-color="#C4492A" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#D9734E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#C4492A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="keyWash" cx="0.48" cy="0.34" r="0.36">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lightBeam" x1="395" y1="220" x2="820" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7F2" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#C4492A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#C4492A" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="chairShadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#111111" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#111111" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Studio Room Shell -->
+  <rect width="1200" height="750" fill="url(#bgWall)"/>
+  <line x1="0" y1="675" x2="1200" y2="675" stroke="#111111" stroke-width="1.5" stroke-opacity="0.14"/>
+
+  <!-- Cyclorama Cove Shell -->
+  <path d="M96 72 H1104 V505 C1104 592 1035 655 935 655 H265 C165 655 96 592 96 505 V72 Z" fill="url(#cycSurface)" stroke="#111111" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Subtle Infinity Curve Horizon Line -->
+  <path d="M96 500 Q600 562 1104 500" stroke="#8C857B" stroke-width="1.5" stroke-dasharray="5 7" stroke-opacity="0.42"/>
+
+  <!-- Overhead Key Light & Warm Terracotta Gel Wash -->
+  <rect x="96" y="72" width="1008" height="583" rx="0" fill="url(#keyWash)"/>
+  <ellipse cx="790" cy="365" rx="340" ry="255" fill="url(#gelGlow)"/>
+  <path d="M398 202 L875 265 L830 520 L382 268 Z" fill="url(#lightBeam)"/>
+
+  <!-- Overhead Rigging Truss & Softbox Bank -->
+  <line x1="250" y1="22" x2="950" y2="22" stroke="#111111" stroke-width="2" stroke-opacity="0.22"/>
+  <line x1="450" y1="0" x2="450" y2="48" stroke="#111111" stroke-width="3"/>
+  <line x1="750" y1="0" x2="750" y2="48" stroke="#111111" stroke-width="3"/>
+  <rect x="385" y="44" width="430" height="36" rx="5" fill="#111111"/>
+  <rect x="401" y="54" width="398" height="16" rx="3" fill="#FCF9F4"/>
+  <!-- Side RGB Accent Tubes -->
+  <rect x="136" y="160" width="8" height="230" rx="4" fill="#111111" fill-opacity="0.82"/>
+  <rect x="138" y="170" width="4" height="210" rx="2" fill="#C4492A" fill-opacity="0.72"/>
+  <rect x="1056" y="160" width="8" height="230" rx="4" fill="#111111" fill-opacity="0.82"/>
+  <rect x="1058" y="170" width="4" height="210" rx="2" fill="#FAF7F2"/>
+
+  <!-- C-Stand, Sandbag & Deep Parabolic Modifier -->
+  <ellipse cx="272" cy="598" rx="46" ry="10" fill="url(#chairShadow)"/>
+  <line x1="272" y1="196" x2="272" y2="594" stroke="#111111" stroke-width="4.5"/>
+  <path d="M228 594 L272 562 L316 594" stroke="#111111" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Sandbag -->
+  <rect x="252" y="574" width="40" height="16" rx="6" fill="#5A544C"/>
+  <!-- Boom Arm & Knuckle -->
+  <circle cx="272" cy="252" r="7" fill="#111111"/>
+  <path d="M242 268 L358 205" stroke="#111111" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Parabolic Dish -->
+  <path d="M338 172 L404 195 L385 275 L330 238 Z" fill="#111111"/>
+  <ellipse cx="395" cy="235" rx="16" ry="42" transform="rotate(-14 395 235)" fill="#FCF9F4" stroke="#111111" stroke-width="2.5"/>
+
+  <!-- Sculptural Boucle Studio Chair & Soft Shadow -->
+  <ellipse cx="645" cy="596" rx="88" ry="16" fill="url(#chairShadow)"/>
+  <!-- Backrest -->
+  <rect x="595" y="450" width="100" height="68" rx="30" fill="#8C857B"/>
+  <rect x="603" y="458" width="84" height="52" rx="24" fill="#9D958A"/>
+  <!-- Seat Cushion -->
+  <rect x="582" y="495" width="126" height="42" rx="18" fill="#EFE8DC" stroke="#111111" stroke-width="2"/>
+  <!-- Legs -->
+  <line x1="604" y1="537" x2="594" y2="592" stroke="#111111" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="686" y1="537" x2="696" y2="592" stroke="#111111" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Minimalist Side Prop Pedestal -->
+  <ellipse cx="835" cy="590" rx="48" ry="10" fill="url(#chairShadow)"/>
+  <rect x="802" y="492" width="66" height="94" rx="2" fill="#EFE8DC" stroke="#111111" stroke-width="1.75"/>
+  <circle cx="835" cy="472" r="20" fill="#C4492A" fill-opacity="0.88"/>
+
+  <!-- Viewfinder Corner Framing Marks -->
+  <path d="M36 58 V36 H58" stroke="#111111" stroke-width="1.5" stroke-opacity="0.22"/>
+  <path d="M1142 36 H1164 V58" stroke="#111111" stroke-width="1.5" stroke-opacity="0.22"/>
+  <path d="M36 692 V714 H58" stroke="#111111" stroke-width="1.5" stroke-opacity="0.22"/>
+  <path d="M1142 714 H1164 V692" stroke="#111111" stroke-width="1.5" stroke-opacity="0.22"/>
+</svg>

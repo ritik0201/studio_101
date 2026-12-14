@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" fill="none">
+  <rect width="900" height="675" fill="#FAF7F2"/>
+  <!-- Lit Vanity Mirror Frame -->
+  <rect x="210" y="85" width="480" height="310" rx="16" fill="#EFE8DC" stroke="#111111" stroke-width="3"/>
+  <rect x="245" y="120" width="410" height="240" rx="8" fill="#FAF7F2" stroke="#111111" stroke-width="1.5"/>
+  <!-- Vanity Bulb Glows -->
+  <circle cx="228" cy="135" r="9" fill="#C4492A" opacity="0.85"/>
+  <circle cx="228" cy="205" r="9" fill="#C4492A" opacity="0.85"/>
+  <circle cx="228" cy="275" r="9" fill="#C4492A" opacity="0.85"/>
+  <circle cx="228" cy="345" r="9" fill="#C4492A" opacity="0.85"/>
+  <circle cx="672" cy="135" r="9" fill="#C4492A" opacity="0.85"/>
+  <circle cx="672" cy="205" r="9" fill="#C4492A" opacity="0.85"/>
+  <circle cx="672" cy="275" r="9" fill="#C4492A" opacity="0.85"/>
+  <circle cx="672" cy="345" r="9" fill="#C4492A" opacity="0.85"/>
+  <!-- Console Desk & Stool -->
+  <rect x="140" y="425" width="620" height="24" rx="4" fill="#111111"/>
+  <rect x="180" y="449" width="20" height="165" fill="#111111"/>
+  <rect x="700" y="449" width="20" height="165" fill="#111111"/>
+  <rect x="385" y="475" width="130" height="28" rx="12" fill="#8C857B"/>
+  <line x1="450" y1="503" x2="450" y2="614" stroke="#111111" stroke-width="6"/>
+  <line x1="405" y1="614" x2="495" y2="614" stroke="#111111" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" fill="none">
+  <rect width="900" height="675" fill="#FAF7F2"/>
+  <!-- Warm Wall & Arched Alcove -->
+  <rect x="0" y="510" width="900" height="165" fill="#EFE8DC"/>
+  <path d="M320 510 V235 C320 155 385 95 450 95 C515 95 580 155 580 235 V510 Z" fill="#EFE8DC"/>
+  <ellipse cx="450" cy="245" rx="95" ry="95" fill="#C4492A" opacity="0.12"/>
+  <!-- Minimalist Sofa Silhouette -->
+  <rect x="195" y="370" width="510" height="110" rx="24" fill="#EFE8DC" stroke="#111111" stroke-width="2.5"/>
+  <rect x="215" y="340" width="225" height="62" rx="18" fill="#FAF7F2" stroke="#111111" stroke-width="2"/>
+  <rect x="460" y="340" width="225" height="62" rx="18" fill="#FAF7F2" stroke="#111111" stroke-width="2"/>
+  <rect x="255" y="362" width="58" height="46" rx="10" fill="#C4492A" opacity="0.78"/>
+  <!-- Coffee Table -->
+  <rect x="335" y="505" width="230" height="14" rx="4" fill="#111111"/>
+  <line x1="370" y1="519" x2="370" y2="565" stroke="#111111" stroke-width="3"/>
+  <line x1="530" y1="519" x2="530" y2="565" stroke="#111111" stroke-width="3"/>
+  <!-- Indoor Studio Plant -->
+  <rect x="745" y="425" width="56" height="85" rx="8" fill="#8C857B"/>
+  <path d="M773 425 C773 365 735 320 710 300 C745 315 768 355 773 395 C778 350 805 305 835 292 C805 320 785 368 773 425 Z" fill="#2D6A4F"/>
+</svg>
